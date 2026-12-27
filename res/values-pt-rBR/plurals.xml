@@ -3,13 +3,13 @@
      SPDX-FileCopyrightText: 2013-2014 The CyanogenMod Project
      SPDX-License-Identifier: Apache-2.0
 -->
-<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <plurals name="backlight_timeout_time">
-        <item quantity="one"><xliff:g id="seconds">%d</xliff:g> segundo</item>
-        <item quantity="other"><xliff:g id="seconds">%d</xliff:g> segundos</item>
-    </plurals>
+<resources>
+    <plurals xmlns:ns0="urn:oasis:names:tc:xliff:document:1.2" name="backlight_timeout_time">
+            <item quantity="one"><ns0:g id="seconds">%d</ns0:g> segundo</item>
+            <item quantity="other"><ns0:g id="seconds">%d</ns0:g> segundos</item>
+        </plurals>
     <plurals name="app_ops_count">
-        <item quantity="one">uma vez</item>
-        <item quantity="other">%d vezes</item>
-    </plurals>
+            <item quantity="one">uma vez</item>
+            <item quantity="other">%d vezes</item>
+        </plurals>
 </resources>
